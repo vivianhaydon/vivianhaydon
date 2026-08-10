@@ -1,26 +1,24 @@
 # Hi, I'm Vivian 👋
 
-I build tools to solve my own problems — and somewhere along the way, tinkering turned into a craft. I'm a self-directed developer focused on **AI**, working toward software architecture and systems design.
+I build tools to solve problems I run into myself. That's what got me into software, and it's still how I learn best: I find something that frustrates me, build a fix, and improve it as I go.
 
-## What I'm about
+I'm a self-taught developer focused on AI, and I'm learning how larger systems are designed and built.
 
-I started out making small, personal tools to fix the friction in my own day. That habit taught me more about software than anything else: how to scope a problem, ship something that works, and rebuild it better the second time. Now I'm deepening that into the fundamentals of designing systems that hold up.
+## What I'm building
 
-- 🧠 **Focus:** applied AI — building with LLMs, automations, and practical tooling
-- 🏗️ **Working toward:** software architecture — clean structure, maintainable systems, thoughtful design
-- 🔧 **How I learn:** by building real things, breaking them, and figuring out why
+Most of my work so far has been in ComfyUI, where I've built custom nodes and workflows to streamline my own AI image pipelines. The process is usually the same: I run into friction, build a rough version to solve it, then rebuild it properly once I understand the problem better.
 
-## Currently
+Lately my focus is on Continuity, a larger project I'm building on my own. It isn't public yet, but it's where everything I've learned from those smaller tools comes together on something real.
 
-- Building out a portfolio of the tools and projects I've made
-- Sharpening my foundations in system design and architecture
-- Always looking for a better way to solve a problem I actually have
+## Also in progress
 
-## Reach me
+* Building with LLMs and automating the parts of my workflow I'd rather not do by hand
+* Studying system design so my next projects are better structured
+* Organizing my public work into a portfolio
 
-- 🌐 Portfolio: *coming soon*
-- 💼 LinkedIn: *coming soon*
+## Get in touch
 
----
+* 🌐 Portfolio: coming soon
+* 💼 LinkedIn: coming soon
 
-<sub>Thanks for stopping by — take a look at my pinned repos below.</sub>
+Thanks for stopping by. Take a look at my pinned repos below.
