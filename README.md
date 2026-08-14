@@ -8,7 +8,7 @@ I'm a self-taught developer focused on AI, and I'm learning how larger systems a
 
 Most of my work so far has been in ComfyUI, where I've built custom nodes and workflows to streamline my own AI image pipelines. The process is usually the same: I run into friction, build a rough version to solve it, then rebuild it properly once I understand the problem better.
 
-Lately my focus is on Continuity, a larger project I'm building on my own. It isn't public yet, but it's where everything I've learned from those smaller tools comes together on something real.
+Lately my focus is on On Model, a larger project I'm building on my own. It isn't public yet, but it's where everything I've learned from those smaller tools comes together on something real.
 
 ## Also in progress
 
