@@ -12,8 +12,7 @@ The space between creating and making software is the most interesting thing I'v
 - **On-Model, my local generative media pipeline.** A Python engine around ComfyUI: graph templates and recipes field-tested to send
   ComfyUI exactly the same graph as the workflows beside them, provenance that names every model file by its hash, and the curation
   tools I judge every render in. Not public yet.
-- **Pip, my second local agent.** A small local LLM helper for my studio. When a probe caught it inventing tool results,
-  one honesty rule took that from 5 of 29 answers to 1 of 58.
+- **Pip, my second local agent.** The first taught me how not to build an agent harness. A small local LLM helper for my studio. When a probe caught it inventing tool results, one honesty rule took that from 5 of 29 answers to 1 of 58.
 - **keep_alive, a rhythm game sketch.** On-rails rhythm action built in a day on my own song: every hit lands on the
   next 16th note as a sound inside the song.
 - **Pip-Amp (in progress).** My own music player, built as a real product.
