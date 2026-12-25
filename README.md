@@ -9,6 +9,7 @@ The space between creating and making software is the most interesting thing I'v
   that used its RTX Upscaler node. My smoke test caught it, I filed
   [the issue](https://github.com/darksidewalker/ComfyUI-DaSiWa-Nodes/issues/24), the maintainer asked for a PR, and
   [my fix](https://github.com/darksidewalker/ComfyUI-DaSiWa-Nodes/pull/26) was merged.
+- **Lily (`lily-live2d`), a Live2D character pack and build tools for LangCore Live2D Studio.** One full-body image split into 38 layers with no hand cutting, plus an expression script and pack builder (`tools/`, AGPL-3.0) that compute pivots and apply face-tracking fixes for any character split with the Studio's splitter. [Repo](https://github.com/vivianhaydon/lily-live2d) and [live browser demo](https://langcore-live2d-studio.togetherconsider.workers.dev/?pkg=vivianhaydon/lily-live2d).
 - **On-Model, my local generative media pipeline.** A Python engine around ComfyUI: graph templates and recipes field-tested to send
   ComfyUI exactly the same graph as the workflows beside them, a record of which models made each render, and the curation tools I judge them in. Not public yet.
 - **Pip, my second local agent.** The first taught me how not to build an agent harness. A small local LLM helper for my studio. When a probe caught it inventing tool results, one honesty rule took that from 5 of 29 answers to 1 of 58.
